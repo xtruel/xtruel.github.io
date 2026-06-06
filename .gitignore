@@ -1,0 +1,10 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.zip
+
+# node (se in futuro usi un build step)
+node_modules/
+dist/
+.cache/
